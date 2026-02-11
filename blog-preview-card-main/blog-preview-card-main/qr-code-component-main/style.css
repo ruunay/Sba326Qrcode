@@ -1,0 +1,52 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: hsl(212, 45%, 89%); /* Slate 300 from Style Guide */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.qr-card {
+    background-color: hsl(0, 0%, 100%); /* White */
+    width: 100%;
+    max-width: 320px;
+    padding: 16px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.qr-image {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.text-content {
+    padding: 24px 12px;
+}
+
+.title {
+    color: hsl(218, 44%, 22%); 
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.description {
+    color: hsl(216, 15%, 48%); 
+    font-size: 15px; 
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: 0.2px;
+}
